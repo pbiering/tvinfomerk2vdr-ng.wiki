@@ -2,5 +2,13 @@ Welcome to the tvinfomerk2vdr-ng wiki!
 
 Supported TV information sources
 
-| Source | URL |
-| tvinfo | https://www.tvinfo.de/ |
+<table>
+<tr>
+<th>Source</th>
+<th>URL</th>
+</tr>
+<tr>
+<td>tvinfo</td>
+<td>https://www.tvinfo.de/</td>
+</tr>
+</table>
